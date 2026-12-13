@@ -1,0 +1,25 @@
+{
+  "bin": {
+    "recolab": "src/cli.js"
+  },
+  "description": "Zero-dependency recommendation engine: user/item collaborative filtering, matrix factorization, content-based TF-IDF, hybrid blending and offline evaluation",
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "recommendation-engine",
+    "collaborative-filtering",
+    "matrix-factorization",
+    "recommender-system",
+    "machine-learning"
+  ],
+  "license": "MIT",
+  "main": "src/index.js",
+  "name": "recolab",
+  "scripts": {
+    "start": "node src/cli.js demo",
+    "test": "node --test tests/*.test.js"
+  },
+  "type": "commonjs",
+  "version": "1.0.0"
+}
